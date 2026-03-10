@@ -1,0 +1,27 @@
+.git
+.gitignore
+
+# Local envs
+osint
+.venv
+venv
+env
+
+# Python cache
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Local outputs
+data
+indirlen_gorseller
+tests
+legacy
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
